@@ -1,8 +1,8 @@
-# headerphant
+# headerphant clone
 
 how do you eat an elephant? one byte at a time!
 
-![horrible drawing of an elephant](images/elipant.png)
+![horrible drawing of fan elephant](images/elipant.png)
 
 This repository contains skeleton headers for a personal C utility library. The idea is that if you build it out, you can use it to support the development of all your future programs. If you write it carefully and safely once, you'll make fewer mistakes in future programs.
 
